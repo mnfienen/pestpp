@@ -2680,7 +2680,7 @@ Once a panther agent is initialised, it tries to connect to the manager. On some
 
 #### <a id='s9-3-5-14' />5.3.5.14 panther_persistent_workers
 
-By design, panther agents persist for the duration of a PESTPP run. All PESTPP-XXX programs have iterative steps that leave agents idle, and with long and variable run times the idle time can be significant and wasteful where computing time is paid for. *panther_persistent_workers* is a Boolean option (default *true*) that, if *false*, shuts down agents when no more forward runs are requested. This decreases idle time but requires users to restart agents manually for the next batch of forward runs, because all agents are shut down at the completion of a batch. It is recommended to set *panther_master_timeout_milliseconds* to a higher value (\>=1000) if setting *panther_persistent_workers* to False to prevent overloading the master.
+By design, panther agents persist for the duration of a PESTPP run. All PESTPP-XXX programs have iterative steps that leave agents idle, and with long and variable run times the idle time can be significant and wasteful where computing time is paid for. *panther_persistent_workers* is a Boolean option (default *true*) that, if *false*, shuts down agents when no more forward runs are requested. This decreases idle time but requires users to restart agents manually for the next batch of forward runs, because all agents are shut down at the completion of a batch. It is recommended to set *panther_master_timeout_milliseconds* to a higher value (\>=1000) if setting *panther_persistent_workers* to *false* to prevent overloading the master.
 
 
 #### <a id='s9-3-5-15' />5.3.5.15 panther_master_timeout_milliseconds
